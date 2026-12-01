@@ -1,0 +1,165 @@
+{
+    "document":  "CN-900 candidato v2",
+    "items":  [
+                  {
+                      "id":  "CTX-001",
+                      "type":  "CTX",
+                      "content":  "El área de cobranzas de una empresa ficticia concilia manualmente los depósitos bancarios\ncontra las facturas emitidas, usando hojas de cálculo descargadas cada mañana.\nEl proceso depende de dos analistas y se retrasa al cierre de mes.",
+                      "source":  "caso-ficticio-v2.md",
+                      "sha256":  "0aa134a7eaa281b1e01d843670d725ebd8fdf9097bac5e441725cdf2bcbe9ebe",
+                      "status":  "vigente",
+                      "trace":  {
+                                    "origin":  "caso-ficticio-v2.md#CTX-001"
+                                }
+                  },
+                  {
+                      "id":  "CTX-002",
+                      "type":  "CTX",
+                      "content":  "Roles involucrados: analista de cobranzas (ejecuta la conciliación), jefe de tesorería\n(aprueba diferencias) y contador general (registra los ajustes contables).",
+                      "source":  "caso-ficticio-v2.md",
+                      "sha256":  "0abd705bbe04156d13e15c8fdaa2655912f30730a04d0f83790668b6ea62830e",
+                      "status":  "vigente",
+                      "trace":  {
+                                    "origin":  "caso-ficticio-v2.md#CTX-002"
+                                }
+                  },
+                  {
+                      "id":  "DEC-001",
+                      "type":  "DEC",
+                      "content":  "Se decide automatizar primero la lectura de extractos bancarios y dejar la aprobación de diferencias en manos del jefe de tesorería.",
+                      "source":  "caso-ficticio-v2.md",
+                      "sha256":  "44c78de5b6af50f55f3f736a290a8a644ee2a01e0082b614e9564bd529ef49e7",
+                      "status":  "reemplazado",
+                      "trace":  {
+                                    "origin":  "caso-ficticio-v2.md#DEC-001",
+                                    "replacedBy":  "DEC-002",
+                                    "authorization":  "AUT-900"
+                                }
+                  },
+                  {
+                      "id":  "DEC-002",
+                      "type":  "DEC",
+                      "content":  "Se decide automatizar la lectura de extractos bancarios y el cruce con facturas; la aprobación de diferencias sigue en manos del jefe de tesorería.",
+                      "source":  "caso-ficticio-v2.md",
+                      "sha256":  "ec77591bb4535d504c47e1a196506db7d007854978b3edbbb6b232cefd237047",
+                      "status":  "vigente",
+                      "trace":  {
+                                    "origin":  "caso-ficticio-v2.md#DEC-002"
+                                }
+                  },
+                  {
+                      "id":  "REG-001",
+                      "type":  "REG",
+                      "content":  "Toda diferencia mayor a S/ 50 entre depósito y factura requiere aprobación del jefe de tesorería.\nNinguna diferencia se ajusta automáticamente.",
+                      "source":  "caso-ficticio-v2.md",
+                      "sha256":  "640c9dfb7028cbc4cfbecc0378be767cacc2e505758227c6f6bbb7c9aa0596a7",
+                      "status":  "vigente",
+                      "trace":  {
+                                    "origin":  "caso-ficticio-v2.md#REG-001"
+                                }
+                  },
+                  {
+                      "id":  "FUN-001",
+                      "type":  "FUN",
+                      "content":  "1. Descargar extractos bancarios.\n2. Cruzar depósitos con facturas abiertas.\n3. Marcar coincidencias exactas como conciliadas.\n4. Enviar diferencias al jefe de tesorería para su aprobación.",
+                      "source":  "caso-ficticio-v2.md",
+                      "sha256":  "95cad24d8161b5638f421d1747dc6b4e6a645cce798dd076a67c3cb80ff07780",
+                      "status":  "vigente",
+                      "trace":  {
+                                    "origin":  "caso-ficticio-v2.md#FUN-001"
+                                }
+                  },
+                  {
+                      "id":  "DAT-001",
+                      "type":  "DAT",
+                      "content":  "Reducción objetivo de 87.5% del tiempo de conciliación.",
+                      "source":  "caso-ficticio-v2.md",
+                      "sha256":  "bdb9f0e19baeeb924794f17f0337db98a154634ed384ddabe062bb9956014c2c",
+                      "status":  "vigente",
+                      "trace":  {
+                                    "origin":  "caso-ficticio-v2.md#DAT-001"
+                                },
+                      "value":  87.5,
+                      "unit":  "%",
+                      "context":  "reducción objetivo del tiempo de conciliación"
+                  },
+                  {
+                      "id":  "DAT-002",
+                      "type":  "DAT",
+                      "content":  "350 horas anuales potenciales liberadas.",
+                      "source":  "caso-ficticio-v2.md",
+                      "sha256":  "869e1c5cfd83c6cdc3ed7345336f893b766d88d4e1ae5a404c7323da371a8bba",
+                      "status":  "vigente",
+                      "trace":  {
+                                    "origin":  "caso-ficticio-v2.md#DAT-002"
+                                },
+                      "value":  350,
+                      "unit":  "horas",
+                      "context":  "horas anuales potenciales liberadas"
+                  },
+                  {
+                      "id":  "DAT-003",
+                      "type":  "DAT",
+                      "content":  "S/ 2,450 de operación anual.",
+                      "source":  "caso-ficticio-v2.md",
+                      "sha256":  "e35a5f3ca38d6d3cd4e84772277aae7dcc91dd7bb2191653d083c677fdcde150",
+                      "status":  "vigente",
+                      "trace":  {
+                                    "origin":  "caso-ficticio-v2.md#DAT-003"
+                                },
+                      "value":  2450,
+                      "unit":  "S/",
+                      "context":  "costo de operación anual"
+                  },
+                  {
+                      "id":  "DAT-004",
+                      "type":  "DAT",
+                      "content":  "S/ 4,450 de costo del primer año.",
+                      "source":  "caso-ficticio-v2.md",
+                      "sha256":  "48222ff92d2467fd79e2218ece08052e9c35a28015f0b8f30ef62bbea431fa9b",
+                      "status":  "vigente",
+                      "trace":  {
+                                    "origin":  "caso-ficticio-v2.md#DAT-004"
+                                },
+                      "value":  4450,
+                      "unit":  "S/",
+                      "context":  "costo del primer año"
+                  },
+                  {
+                      "id":  "DAT-005",
+                      "type":  "DAT",
+                      "content":  "S/ 9,350 de costo a tres años.",
+                      "source":  "caso-ficticio-v2.md",
+                      "sha256":  "61bd8fb37a82bbd2918d850fdb283380ed37c6ea73ec07352c9e9b9083aa0c32",
+                      "status":  "vigente",
+                      "trace":  {
+                                    "origin":  "caso-ficticio-v2.md#DAT-005"
+                                },
+                      "value":  9350,
+                      "unit":  "S/",
+                      "context":  "costo a tres años"
+                  },
+                  {
+                      "id":  "RES-001",
+                      "type":  "RES",
+                      "content":  "No se otorga acceso de escritura al sistema contable; la solución solo lee extractos y facturas.",
+                      "source":  "caso-ficticio-v2.md",
+                      "sha256":  "3b96109977b0223af95712c5e889a6d23da2919c709d505e35d9db11b3dc9fcd",
+                      "status":  "vigente",
+                      "trace":  {
+                                    "origin":  "caso-ficticio-v2.md#RES-001"
+                                }
+                  },
+                  {
+                      "id":  "APR-001",
+                      "type":  "APR",
+                      "content":  "Acta ficticia de revisión del caso firmada por el jefe de tesorería (registro de prueba, sin validez real).",
+                      "source":  "caso-ficticio-v2.md",
+                      "sha256":  "59e51956aea939eef120bf0f27914f3fb4118740f49e5e5810e1dc57996b00ed",
+                      "status":  "vigente",
+                      "trace":  {
+                                    "origin":  "caso-ficticio-v2.md#APR-001"
+                                }
+                  }
+              ]
+}

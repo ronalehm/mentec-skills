@@ -1,0 +1,151 @@
+﻿{
+    "capturedAt":  "2026-11-29T09:34:27.5127709-05:00",
+    "baseCommit":  "99d5d89240cf9883256a96282b19548639272b17",
+    "note":  "Post-sync baseline. Pre-sync hashes were not captured: GS sync ran before the plan was received.",
+    "trees":  {
+                  "app-builder":  "5a87e2dbb8d5e739dc42a7b7984b9c79e1553a0a",
+                  "skills/discovery-mentec":  "75321b5ed8d7f51d8448ff9ae5b6d5b9b0731ce0"
+              },
+    "files":  [
+                  {
+                      "path":  ".gitattributes",
+                      "group":  "untracked",
+                      "sha256":  "1d5d71dcc6ccd28ab46a335349ecc74742ca4b81f4fcad212f8d134f70f1f13e"
+                  },
+                  {
+                      "path":  ".gitignore",
+                      "group":  "untracked",
+                      "sha256":  "583583d0d15710b8b1d0b2983b5759e8c7d1c617fd61e27467c1714c7eee1420"
+                  },
+                  {
+                      "path":  "CHANGELOG.md",
+                      "group":  "untracked",
+                      "sha256":  "a5d7085222747f410dfd228fed2ad6f0bd21fea0aec1cd0fa71a6d932614c3f8"
+                  },
+                  {
+                      "path":  "README.md",
+                      "group":  "untracked",
+                      "sha256":  "850c0b029fb96fee60570e0406fbd1010a671e94c05b164cfa72894d3c148f92"
+                  },
+                  {
+                      "path":  "scripts/install.ps1",
+                      "group":  "untracked",
+                      "sha256":  "1d3d8dcb1935a0671de16dd1dc82721a9c09d0d164eda2efa49580c778c3631d"
+                  },
+                  {
+                      "path":  "scripts/install.sh",
+                      "group":  "untracked",
+                      "sha256":  "071b99c1a7996b0911ae09b587909a84833014532d7db6d3a226a80c9541d893"
+                  },
+                  {
+                      "path":  "skills/app-builder/SKILL.md",
+                      "group":  "untracked",
+                      "sha256":  "96e46a4fed516efdde8d7f23081d39b3eb3df91e61fc9b7f1dd268038ac1996c"
+                  },
+                  {
+                      "path":  "skills/app-builder/references/bootstrap.md",
+                      "group":  "untracked",
+                      "sha256":  "e0218a8e74c3969ff2b39e4ff0fce4f38b02ab0f3f7d596010d86055e516d643"
+                  },
+                  {
+                      "path":  "skills/app-builder/references/git-independence.md",
+                      "group":  "untracked",
+                      "sha256":  "afbe632b4a853e5143bd7b44ddd6d908ecac4cea42b34a3de7a3d619abef72e7"
+                  },
+                  {
+                      "path":  "skills/app-builder/references/infrastructure.md",
+                      "group":  "untracked",
+                      "sha256":  "bee7eaf985eb07c5c4ca1dba241aba83c2534db83f658bc8a33a070914ba35ff"
+                  },
+                  {
+                      "path":  "skills/app-builder/references/product-roadmap.md",
+                      "group":  "untracked",
+                      "sha256":  "ddd7b7f7ff885a908948b971c72b9c0dee6ea589a52c4242fec5dcac07af65ba"
+                  },
+                  {
+                      "path":  "skills/app-builder/references/validation.md",
+                      "group":  "untracked",
+                      "sha256":  "9a066be160357b7cb5726123a4bc8847da19f5c07e5dc70d8cd6ab9a8b7c65d7"
+                  },
+                  {
+                      "path":  "app-builder/SKILL.md",
+                      "group":  "app-builder/SKILL.md",
+                      "sha256":  "96e46a4fed516efdde8d7f23081d39b3eb3df91e61fc9b7f1dd268038ac1996c"
+                  },
+                  {
+                      "path":  "app-builder/references/bootstrap.md",
+                      "group":  "app-builder/references",
+                      "sha256":  "e0218a8e74c3969ff2b39e4ff0fce4f38b02ab0f3f7d596010d86055e516d643"
+                  },
+                  {
+                      "path":  "app-builder/references/git-independence.md",
+                      "group":  "app-builder/references",
+                      "sha256":  "afbe632b4a853e5143bd7b44ddd6d908ecac4cea42b34a3de7a3d619abef72e7"
+                  },
+                  {
+                      "path":  "app-builder/references/infrastructure.md",
+                      "group":  "app-builder/references",
+                      "sha256":  "bee7eaf985eb07c5c4ca1dba241aba83c2534db83f658bc8a33a070914ba35ff"
+                  },
+                  {
+                      "path":  "app-builder/references/product-roadmap.md",
+                      "group":  "app-builder/references",
+                      "sha256":  "ddd7b7f7ff885a908948b971c72b9c0dee6ea589a52c4242fec5dcac07af65ba"
+                  },
+                  {
+                      "path":  "app-builder/references/validation.md",
+                      "group":  "app-builder/references",
+                      "sha256":  "9a066be160357b7cb5726123a4bc8847da19f5c07e5dc70d8cd6ab9a8b7c65d7"
+                  },
+                  {
+                      "path":  "skills/discovery-mentec/SKILL.md",
+                      "group":  "skills/discovery-mentec",
+                      "sha256":  "e95187ac0c82409ef9913cc9c47d0e8161afdad37cdc0b7d1ef5271eea5049b2"
+                  },
+                  {
+                      "path":  "skills/discovery-mentec/examples/CN-001.md",
+                      "group":  "skills/discovery-mentec",
+                      "sha256":  "39803e3d74a7807955b13af789dabf8106583f222b8693d08887df28202eb454"
+                  },
+                  {
+                      "path":  "skills/discovery-mentec/examples/CN-002.md",
+                      "group":  "skills/discovery-mentec",
+                      "sha256":  "d67ca9e88a7a23c87c13789d894ba2de9ad860e4077e8735df77f5befbcd9862"
+                  },
+                  {
+                      "path":  "skills/discovery-mentec/examples/CN-003.md",
+                      "group":  "skills/discovery-mentec",
+                      "sha256":  "82f2b87cb3a94ab1b1168098ab84962a388bf29c35bc44110f8c15e1d4751757"
+                  },
+                  {
+                      "path":  "skills/discovery-mentec/examples/CN-004.md",
+                      "group":  "skills/discovery-mentec",
+                      "sha256":  "47a38923c07023f78133db8c847d893d26f64edd756aaaa0a68c884b22663886"
+                  },
+                  {
+                      "path":  "skills/discovery-mentec/examples/CN-005.md",
+                      "group":  "skills/discovery-mentec",
+                      "sha256":  "1f29f75f85f660d334d4db7322553f8e635ce2e8a245a3e748a3319e04fdb546"
+                  },
+                  {
+                      "path":  "skills/discovery-mentec/examples/cinco-casos.md",
+                      "group":  "skills/discovery-mentec",
+                      "sha256":  "672efebcbc8fb6545f620ce317e13f8e665cd0988840aa5073bf82f7a9e4c649"
+                  },
+                  {
+                      "path":  "skills/discovery-mentec/references/evaluacion.md",
+                      "group":  "skills/discovery-mentec",
+                      "sha256":  "c5b3bcfccf7e00d3b9a51da8554978dd9d06e5783429df712121467214ab0646"
+                  },
+                  {
+                      "path":  "skills/discovery-mentec/references/plantilla.md",
+                      "group":  "skills/discovery-mentec",
+                      "sha256":  "64605727ddde727c522b1d79e80b1801d3c93f9aeab2fb072d9cb77ddd4df741"
+                  },
+                  {
+                      "path":  "skills/discovery-mentec/references/salida.md",
+                      "group":  "skills/discovery-mentec",
+                      "sha256":  "74ca9ab14201709bd764d7f3bd54e54d1e5215ab904d28f8192adb1f279fedb0"
+                  }
+              ]
+}

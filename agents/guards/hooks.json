@@ -1,0 +1,32 @@
+{
+  "disableAllHooks": false,
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          { "type": "command", "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"__MENTEC_GUARDS_DIR__/approval-guard.ps1\"", "timeout": 30, "onFailure": "block" }
+        ]
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Read|Grep|Glob",
+        "hooks": [
+          { "type": "command", "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"__MENTEC_GUARDS_DIR__/path-guard.ps1\"", "timeout": 30, "onFailure": "block" }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"__MENTEC_GUARDS_DIR__/bash-guard.ps1\"", "timeout": 30, "onFailure": "block" }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"__MENTEC_GUARDS_DIR__/gate-recorder.ps1\" -HookNotice", "timeout": 30 }
+        ]
+      }
+    ]
+  }
+}
