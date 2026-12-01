@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "components": {
+    "mentec-skill-maintainer": {
+      "version": "0.1.0",
+      "status": "bootstrap",
+      "maintenanceLevel": "M4",
+      "changelog": "agents/CHANGELOG.md",
+      "installBlockers": ["BR-H1"],
+      "renderToken": "__MENTEC_GUARDS_DIR__",
+      "install": [
+        { "source": "agents/mentec-skill-maintainer.md", "target": "agents/mentec-skill-maintainer.md", "render": true },
+        { "source": "agents/guards/common.ps1", "target": "mentec-maintainer/guards/common.ps1", "render": false },
+        { "source": "agents/guards/path-guard.ps1", "target": "mentec-maintainer/guards/path-guard.ps1", "render": false },
+        { "source": "agents/guards/bash-guard.ps1", "target": "mentec-maintainer/guards/bash-guard.ps1", "render": false },
+        { "source": "agents/guards/approval-guard.ps1", "target": "mentec-maintainer/guards/approval-guard.ps1", "render": false },
+        { "source": "agents/guards/gate-recorder.ps1", "target": "mentec-maintainer/guards/gate-recorder.ps1", "render": false },
+        { "source": "agents/guards/hooks.json", "target": "mentec-maintainer/hooks.json", "render": true }
+      ]
+    }
+  },
+  "skills": {
+    "discovery-mentec": { "version": "3.2", "path": "skills/discovery-mentec", "maintainedBy": "mentec-skill-maintainer" },
+    "app-builder": { "version": "1.0.0", "path": "app-builder", "maintainedBy": "mentec-skill-maintainer" }
+  }
+}
